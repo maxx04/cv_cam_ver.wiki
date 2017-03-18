@@ -1,1 +1,0 @@
-17.03.17 - Basis für die Keypoints erstellt. Nächste Schritt sammeln Keypoints mit Gradient.
