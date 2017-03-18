@@ -9,8 +9,8 @@ Das ist nur **für Spaß**.
 
 ***
 
-1. Erster Schritt die "keypoints" sammeln.
-1. In die Segmente umwanden.
+1. Die "keypoints" sammeln.
+1. In die Liniensegmente umwanden.
 1. In die Konturen umwandeln.
 1. Verbindung zwischen den Bildern ermitteln.
 
