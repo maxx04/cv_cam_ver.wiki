@@ -6,3 +6,5 @@
 
 1. Nächstes Bild vorsehen, und dann auf dem Unterschied lernen.
 
+1. Wie bei Hr. Hartter Farbenhistogramm und Form des Einfarbiges Region soll verwendet werden.
+
