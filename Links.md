@@ -1,0 +1,1 @@
+[Bildbasierte Positionserkennung und Aktualisierung von modellierten Objekten in Gebäuden. Tim Hartter](www.pav-web.de/tim/pdfs/Diplomarbeit.pd)
