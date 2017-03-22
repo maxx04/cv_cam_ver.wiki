@@ -8,3 +8,5 @@
 
 1. Wie bei Hr. Hartter Farbenhistogramm und Form des Einfarbiges Region soll verwendet werden.
 
+1. Sensoren sollen wie Pyramide aufgebaut werden: Bild geteilt auf 9 Bereiche, dann nächste Ebene: jedes Bereich geteilt auf 9 Bereiche usw. Dabei bei Analyse wird in Gegenrichtung gegangen, Punkte und Segmente setzen sich zusammen nur von Nachbarschaft. Diese Struktur soll aufgebaut werden in "sensor_set".
+
