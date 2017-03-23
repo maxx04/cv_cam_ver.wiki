@@ -10,3 +10,7 @@
 
 1. Sensoren sollen wie Pyramide aufgebaut werden: Bild geteilt auf 9 Bereiche, dann nächste Ebene: jedes Bereich geteilt auf 9 Bereiche usw. Dabei bei Analyse wird in Gegenrichtung gegangen, Punkte und Segmente setzen sich zusammen nur von Nachbarschaft. Diese Struktur soll aufgebaut werden in "sensor_set".
 
+1. Die "ruhige" Sensoren die keine K-Punkte ausweisen können zu Konturenerkennung dienen.
+
+1. Sensoren die haben nur zwei K-Punkte bilden saubere Grenze/Liniensegment obwohl das ist nicht immer so.
+
