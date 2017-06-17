@@ -1,15 +1,27 @@
 Braucht man verschiedene Strategien um zusammenliegende Bereich mit den Außenkonturen abzugrenzen. 
 
 1. von oben nach unten teilen die Bereiche bis zu einzigem Sensor.
-1.  von unten nach oben die Sensoren in gruppen und dann die zusammenführen.
+1. von unten nach oben die Sensoren in gruppen und dann die zusammenführen.
 1. jeder einer nach einander
 
-Örtlichen Zusammenhang soll schon beim Sensoraufbau aufgebaut werden, dann kommen schichten wo mehrere Sensoren werden zusammengeführt. Also steht die Aufgabe das gleiche Konturen aus dem Satz zusammenführen.
+Kontur beinhaltet:
+* Histogramm, 
+* nacheinander folgende Punkte (was ist besser Koordinaten speichern oder verweis auf Sensor?)
+* Grenzpunkte an Seite (kann über mehrere Seiten durchgehen, auch verweise auf Sensor?).
 
-Als erste Schritt die Listen zu zusammenliegenden Sensoren mit gleichen Histogrammen erstellen. So zusagen die Pyramide, die in Sensors Set soll schon aufgebaut sein. die hat Position und Level. Positionen (Mitte, links, rechts, oben, unten, oben-links, oben-rechts, unten-links, unten-rechts) eigentlich als Matrix kann man betrachten. 3x3. Berührende Punkte wachsen immer mal 3 mit jedem Level.
+Konturen zusammenführen:
+1. Histogrammen vergleichen.
+1. Wenn ja, gleiche Verweise auf Sensoren suchen.
+1. Dann die Grenzbereiche vergleichen, oder verweise vergleichen.
+1. und ab erstes gleiches verweis, punkte vom Zweiten Kontur nehmen
+1. bis wieder gleiches Sensor in Kontur 1 wird gefunden, dann
+1. Punkte vom ersten Kontur nehmen
+1. und so abwechselnd.
+
+Als erstes Schritt ist die Listen zu zusammenliegenden Sensoren mit gleichen Histogrammen zu erstellen. So zusagen die Pyramide, die in Sensors Set soll schon aufgebaut sein. die hat Position und Level. Positionen (Mitte, links, rechts, oben, unten, oben-links, oben-rechts, unten-links, unten-rechts) eigentlich als Matrix kann man betrachten. 3x3. Berührende Punkte wachsen immer mal 3 mit jedem Level.
 
 Gibt es grenzen und gibt es interne Punkten. Die grenzende Punkte dann kommen zusammen und sollen zusammengeführt werden.
-Jedes grenzbereich wird zusammengeführt. Zusammenkommen Begrenzung und Konturgrenze. Die Stücke zwischen den Punkten mit gleiches Histogramm werden gelöscht und die zwei enden vom Kontur werden zusammengebunden.
+Jedes Grenzbereich wird zusammengeführt. Zusammenkommen Begrenzung und Konturgrenze. Die Stücke zwischen den Punkten mit gleiches Histogramm werden gelöscht und die zwei enden vom Kontur werden zusammengebunden.
 
 __Daten:__
 
