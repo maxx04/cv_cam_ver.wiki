@@ -6,8 +6,10 @@ Braucht man verschiedene Strategien um zusammenliegende Bereich mit den Außenko
 
 Kontur beinhaltet:
 * Histogramm, 
-* nacheinander folgende Punkte (was ist besser Koordinaten speichern oder verweis auf Sensor?)
+* nacheinander folgende Punkte (was ist besser Koordinaten speichern oder verweis auf Sensor? 
+Wenn grenzen gehen durch Sensoren dann Verweise sind besser.)
 * Grenzpunkte an Seite (kann über mehrere Seiten durchgehen, auch verweise auf Sensor?).
+Grenzpunkte erhöhen Geschwindigkeit und es ist nicht notwendig alle punkte durchzugehen.
 
 Konturen zusammenführen:
 1. Histogrammen vergleichen.
