@@ -4,18 +4,21 @@ Braucht man verschiedene Strategien um zusammenliegende Bereich mit den Außenko
 1. von unten nach oben die Sensoren in gruppen und dann die zusammenführen.
 1. jeder einer nach einander
 
-Kontur beinhaltet:
+
+___Kontur beinhaltet:___
 * Histogramm, 
 * nacheinander folgende Punkte (was ist besser Koordinaten speichern oder verweis auf Sensor? 
 Wenn grenzen gehen durch Sensoren dann Verweise sind besser.)
-* Grenzpunkte an Seite (kann über mehrere Seiten durchgehen, auch verweise auf Sensor?).
+
+___Block beinhaltet:___
+* Grenzpunkte an Seite (gehört zu Block?, kann über mehrere Seiten durchgehen, auch verweise auf Sensor?).
 Grenzpunkte erhöhen Geschwindigkeit und es ist nicht notwendig alle punkte durchzugehen.
 
 Konturen zusammenführen:
-1. Histogrammen vergleichen.
-1. Wenn ja, gleiche Verweise auf Sensoren suchen.
-1. Dann die Grenzbereiche vergleichen, oder verweise vergleichen.
-1. und ab erstes gleiches verweis, punkte vom Zweiten Kontur nehmen
+1. Histogrammen vergleichen;
+1. Wenn ja, gleiche Verweise auf Sensoren suchen;
+1. Dann die Grenzbereiche vergleichen, oder verweise vergleichen;
+1. und ab erstes gleiches Verweis (gleiches Punkt), dann punkte vom Zweiten Kontur nehmen;
 1. bis wieder gleiches Sensor in Kontur 1 wird gefunden, dann
 1. Punkte vom ersten Kontur nehmen
 1. und so abwechselnd.
