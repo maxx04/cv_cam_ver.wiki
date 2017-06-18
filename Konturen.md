@@ -8,16 +8,17 @@ Braucht man verschiedene Strategien um zusammenliegende Bereich mit den Außenko
 ___Kontur beinhaltet:___
 * Histogramm, 
 * nacheinander folgende Punkte (was ist besser Koordinaten speichern oder verweis auf Sensor? 
-Wenn grenzen gehen durch Sensoren dann Verweise sind besser.)
+Wenn grenzen gehen durch Sensoren dann Verweise sind besser.) Punkt Reihenfolge in **Uhrzeigersinn**
 
-___Block beinhaltet:___
-* Grenzpunkte an Seite (gehört zu Block?, kann über mehrere Seiten durchgehen, auch verweise auf Sensor?).
-Grenzpunkte erhöhen Geschwindigkeit und es ist nicht notwendig alle punkte durchzugehen.
+___Block beinhaltet:___ 
+* Vektor von Konturen
+* Grenzpunkte an Seiten mit Konturnummer (gehört zu Block?, kann über mehrere Seiten durchgehen, auch verweise auf Sensor?). Grenzpunkte erhöhen Geschwindigkeit und es ist nicht notwendig alle punkte durchzugehen.
 
 Konturen zusammenführen:
 1. Histogrammen vergleichen;
 1. Wenn ja, gleiche Verweise auf Sensoren suchen;
 1. Dann die Grenzbereiche vergleichen, oder verweise vergleichen;
+1. Verbinden nur wenn mehr ein punkt an grenze liegt.
 1. und ab erstes gleiches Verweis (gleiches Punkt), dann punkte vom Zweiten Kontur nehmen;
 1. bis wieder gleiches Sensor in Kontur 1 wird gefunden, dann
 1. Punkte vom ersten Kontur nehmen
