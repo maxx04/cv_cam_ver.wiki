@@ -3,3 +3,4 @@
 1. [Stereovision Datasets](http://vision.middlebury.edu/stereo/data/)
 1. [Danstrother Stereo Vision](https://danstrother.com/2011/06/10/fpga-stereo-vision-core-released/)
 1. [Centeye](http://www.centeye.com/)
+1. [Embeddedeye](http://http://embeddedeye.com//)
