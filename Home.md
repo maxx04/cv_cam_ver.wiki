@@ -10,9 +10,8 @@ Dieses Projekt ist nur **für Spaß**.
 
 Subschritte:
 
-1. Die Bewegung soll erkannt werden durch die Analyse von der Bildreihenfolge
-+ Die "keypoints" sammeln.
-+ In die Liniensegmente umwanden.
-+ In die Konturen umwandeln.
-1. Konformität zwischen den Bildern ermitteln um Objekte und denen Änderung zu feststellen.
++ Die Bewegung soll erkannt werden durch die Analyse von der Bildreihenfolge.
+Konformität zwischen den Bildern ermitteln um Objekte und denen Änderung zu feststellen.
+
++ Durch Objektposition und Formänderung und Stereoskopisches Effekt den Abstand zu Kamera abschätzen. 
 
