@@ -2,6 +2,8 @@
 
 **Kollisionsgefahr (Abstand zu bewegendes oder näherndes Objekt) soll mittels Stereokamera erkannt werden.**
 
+Schlüsselwörter: 'optical flow', FPGA
+
 ***
 Bemerkung: Das alles gibt es schon. Menge Wissenschaftler arbeiten dran, Militär und Automotiv.
 Dieses Projekt ist nur **für Spaß**.
