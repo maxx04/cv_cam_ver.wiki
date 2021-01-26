@@ -14,3 +14,5 @@
 
 1. Sensoren die haben nur zwei K-Punkte bilden saubere Grenze/Liniensegment obwohl das ist nicht immer so.
 
+1. Bewegung kann sich nicht plötzlich ändern.
+
